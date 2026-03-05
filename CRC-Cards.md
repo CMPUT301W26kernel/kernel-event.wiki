@@ -22,7 +22,7 @@
 
 ---
 
-## Waitlist
+## Waitinglist
 
 | Responsibilities | Collaborators |
 |---|---|
@@ -121,7 +121,7 @@
 
 ---
 
-## Porfile
+## Profile
 
 | Responsibilities | Collaborators |
 |---|---|
